@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desserts - Bhumika Café</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f1ea;
+    }
+
+    .hero {
+      height: 50vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1551024601-bec78aea704b') center/cover no-repeat;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: bold;
+    }
+
+    .menu-section {
+      padding: 50px 20px;
+    }
+
+    .dessert-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .dessert-card:hover {
+      transform: scale(1.03);
+    }
+
+    .dessert-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    footer {
+      background: #3e2723;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">☕ Bhumika Café</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="dessert.html">Desserts</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div>
+    <h1>Sweet Desserts</h1>
+    <p>Delicious treats to make your day better 🍰</p>
+  </div>
+</section>
+
+<!-- Desserts -->
+<section class="menu-section container">
+
+  <div class="row g-4">
+
+    <!-- Cake -->
+    <div class="col-md-4">
+      <div class="dessert-card">
+        <img src="images/chocolate-cake.jpg" alt="Chocolate Cake">
+        <div class="p-3">
+          <h5>Chocolate Cake</h5>
+          <p>Rich and creamy chocolate layers.</p>
+          <strong>₹140</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Brownie -->
+    <div class="col-md-4">
+      <div class="dessert-card">
+        <img src="images/brownie.jpg" alt="Brownie">
+        <div class="p-3">
+          <h5>Chocolate Brownie</h5>
+          <p>Soft and fudgy chocolate brownie.</p>
+          <strong>₹120</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ice Cream -->
+    <div class="col-md-4">
+      <div class="dessert-card">
+        <img src="images/ice-cream.jpg" alt="Ice Cream">
+        <div class="p-3">
+          <h5>Ice Cream</h5>
+          <p>Cold and creamy dessert treat.</p>
+          <strong>₹100</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Bhumika Café | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
